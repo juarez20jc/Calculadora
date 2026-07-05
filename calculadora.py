@@ -62,6 +62,7 @@ class Calculadora:
         self.actualizar_pantalla()
 
 
+
 if __name__ == "__main__":
     root = tk.Tk()
     app = Calculadora(root)
